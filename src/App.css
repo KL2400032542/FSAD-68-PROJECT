@@ -1,0 +1,101 @@
+/* ── Jobs Page ── */
+.jobs-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.jobs-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.jobs-page-icon {
+  font-size: 28px;
+}
+
+.jobs-page-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #e8e6f0;
+}
+
+.jobs-page-sub {
+  font-size: 13px;
+  color: var(--grey);
+  margin-top: 2px;
+}
+
+.jobs-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.jobs-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.jobs-search-icon {
+  position: absolute;
+  left: 10px;
+  font-size: 14px;
+  pointer-events: none;
+}
+
+.jobs-search-input {
+  padding: 8px 14px 8px 34px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  color: #d4d0e8;
+  font-size: 13px;
+  outline: none;
+  width: 260px;
+  transition: border 0.15s;
+  font-family: inherit;
+}
+
+.jobs-search-input::placeholder {
+  color: #5e5c72;
+}
+
+.jobs-search-input:focus {
+  border-color: rgba(124, 92, 250, 0.5);
+  background: rgba(124, 92, 250, 0.06);
+}
+
+/* Stats row */
+.jobs-stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.jobs-stat-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.jobs-stat-label {
+  font-size: 11px;
+  color: var(--grey);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 6px;
+}
+
+.jobs-stat-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #e8e6f0;
+}
